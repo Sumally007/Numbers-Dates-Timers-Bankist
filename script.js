@@ -328,3 +328,20 @@ console.log(Math.floor(-23.9));
 // toFixed() method is used to round a value to a decimal places to the argument value you pass
 console.log((2.7).toFixed(0));
 console.log((27.7).toFixed(3));
+
+///////////////////////////////////////////////////////////////Remainder Operator (%): this is return the remeinder of a division
+// the following is the function to test if the number is even using ther remainder operator, the equality part will return true or false based on the number passed to the function
+const isEven = n => n % 2 === 0;
+console.log(isEven(8));
+console.log(isEven(23));
+
+// this is the event handler that when clicked something is happen based on the condition that is made by the remainder operator
+labelBalance.addEventListener('click', function () {
+  // the spread operator used to transform the node list of movements row to arrays so that you can do something to the each array
+  [...document.querySelectorAll('.movements__row')].forEach(function (row, i) {
+    // this will select row 0, 2, 4, 6
+    if (i % 2 === 0) row.style.backgroundColor = 'orangered';
+    // this will select row 0, 3, 6, 9
+    if (i % 3 === 0) row.style.backgroundColor = 'blue';
+  });
+});
