@@ -345,3 +345,46 @@ labelBalance.addEventListener('click', function () {
     if (i % 3 === 0) row.style.backgroundColor = 'blue';
   });
 });
+
+/////////////////////////////////////////////////////////////// Numeric Separators
+const diameter = 287_325_000_000;
+console.log(diameter);
+
+const price = 345_99;
+console.log(price);
+
+const transferFee1 = 15_00;
+const transferFee2 = 1_500;
+
+const PI = 3.1415;
+console.log(PI);
+
+// these won't work
+// console.log(Number('230_000'));
+// console.log(parseInt('230_000'));
+
+/////////////////////////////////////////////////////////////// //
+console.log(2 ** 53 - 1);
+console.log(Number.MAX_SAFE_INTEGER);
+//BigInt(): this is used to store number as much as you want
+console.log(876543345679876543234567n);
+console.log(BigInt(23456543));
+// Operations
+console.log(1000n + 10000n);
+console.log(876543345679876543234567n * 1000000n);
+// console.log(Math.sqrt(16n))
+
+const huge = 22345676543456n;
+const num = 23;
+console.log(huge * BigInt(num));
+
+// Exceptions
+console.log(20n > 15);
+console.log(20n === 20);
+console.log(typeof 20n);
+console.log(20n == '20');
+
+console.log(huge + ' is REALLY big!!!');
+
+// Divisions : it cut off the decimal part
+console.log(11n / 3n);
